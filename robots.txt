@@ -1,0 +1,23 @@
+User-agent: *
+Allow: /
+
+User-agent: GPTBot
+Allow: /
+
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+Sitemap: https://ramascript.com/Donee/sitemap.xml
+
+# AI Crawler Guides
+# https://ramascript.com/Donee/llms.txt
+# https://ramascript.com/Donee/llms-full.txt

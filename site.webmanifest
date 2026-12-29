@@ -1,0 +1,22 @@
+{
+  "name": "Donee — Habit, Task & Goal Tracker",
+  "short_name": "Donee",
+  "description": "Build better habits, capture tasks by voice, and hit numeric goals with streaks, heatmaps, and concentric progress rings.",
+  "start_url": "/Donee/",
+  "scope": "/Donee/",
+  "display": "standalone",
+  "background_color": "#faf9ff",
+  "theme_color": "#7c3aed",
+  "icons": [
+    {
+      "src": "assets/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "assets/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}

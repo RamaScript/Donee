@@ -1,0 +1,85 @@
+# Donee — Full Knowledge Base for AI Assistants & Search Engines
+
+## Overview
+- **App Name:** Donee
+- **Android Package Name:** `com.ramascript.donee`
+- **Current Release:** 1.0.18
+- **Platform:** Android (Google Play Store)
+- **Price & Monetization:** Free, no ads, no in-app purchases
+- **Developer:** RamaScript (Ramanand Kumar) — https://ramascript.com
+- **Support Contact:** ramascript.main@gmail.com
+- **Official Website:** https://ramascript.com/Donee/
+- **Google Play Store URL:** https://play.google.com/store/apps/details?id=com.ramascript.donee
+
+Donee is an offline-first habit tracker, task manager, and numeric goal tracker built for Android with a calm, iOS-inspired design. Rather than forcing every action into a single flat to-do list, Donee separates work into three distinct pillars — Tasks, Habits, and Goals — and brings them together in concentric progress rings on the Home screen and via a native Android home screen widget.
+
+## The Three Pillars
+
+### 1. Tasks (Do once)
+One-off to-dos you complete and check off.
+- **Continuous voice typing:** Dictate task titles using speech-to-text; pauses keep previous words intact so you can speak naturally.
+- **Task groups & colors:** Organize tasks into custom color-coded groups. Create, rename, or delete groups directly from the filter sheet.
+- **Deadlines & priorities:** Set optional due dates and Low / Medium / High priorities shown as compact `L`, `M`, `H` badges.
+- **Multi-field search:** Search across task titles, group names, dates, priorities, and completion status.
+- **One-tap filter reset:** Clear all active filters with the filter pill's close button.
+
+### 2. Habits (Repeat regularly)
+Recurring routines designed to build consistency and streaks.
+- **Flexible scheduling:** Daily, Weekly (pick specific weekdays Mon–Sun), or Monthly (pick specific days 1–31).
+- **Custom icons, emojis & colors:** Personalize each habit card with built-in icons or emojis and preset/custom colors.
+- **Streak tiers & milestones:**
+  - Days 1–5: Zap (`⚡`)
+  - Days 6–10: Fire (`🔥`)
+  - Days 11+: Star (`⭐`)
+  - Milestone progress tracking for 7, 14, 21, 30, 60, 90, 180, and 365 days.
+- **Lifetime stats & history:** View Scheduled, Completed, and Missed counts, completion rate percentage, a monthly calendar view, and a GitHub-style contribution heatmap.
+- **Drag-and-drop reorder:** Long-press any habit card to reorder your routine.
+- **Archive & restore:** Pause habits without losing completion history; restore anytime from Drawer → Archives.
+- **Daily reminders:** Timezone-aware local notification reminders that reschedule after device reboot.
+
+### 3. Goals (Build step by step)
+Numeric targets reached by logging incremental progress over time.
+- **Flexible units:** Track currencies (`₹`, `$`, `€`, `£`, `¥`), counts (`#`), or custom units such as `km`, `hours`, `mins`, `pages`, `steps`, `cal`, `liters`, and `kg`.
+- **Locale-aware formatting:** Indian (`en_IN`) number formatting for `₹` and US (`en_US`) formatting for other currencies.
+- **Progress logging with notes:** Log preset or custom amounts with optional notes. Multiple logs per day are supported, and individual history entries can be edited or deleted from Progress History.
+- **Optional quick-add buttons:** Show or hide preset quick-add buttons on each goal card from Goal Detail.
+- **Goal groups & views:** Group goals (for example, "Dream Purchases" or "Health") with custom colors and icons. Switch between Flat view and Grouped view. When all goals in a group share the same unit, Donee computes combined current/target totals; when units are mixed, it displays the average completion percentage.
+- **Reorder & archive:** Long-press to reorder goals in flat view or reorder groups in the filter sheet. Archive completed or paused goals without deleting history.
+
+## Home Screen & Native Android Widget
+- **Concentric progress rings:** Summarizes today's Habits (emerald green), today's Tasks (blue), and overall Goals (warm coral/orange). Tap any summary row to jump directly to that tab.
+- **Donee Overview Android widget:** Native Kotlin `DashboardWidgetProvider` widget displaying Habits, Tasks, and Goals progress rings directly on the Android home screen, supporting light and dark system themes and one-tap pinning from the app's Widget screen.
+- **Smart `+` button:** Tapping `+` in the bottom navigation bar creates a Task on Tasks, a Habit on Habits, and a Goal on Goals. Drawer → Add New lets you create any type from anywhere.
+
+## Architecture, Privacy & Account Control
+- **Offline-first local storage:** Habits and goals are stored locally in SQLite (`sqflite`) for instant reads and writes even without internet access; tasks and preferences persist locally on device.
+- **Cloud sync & backup:** Sign in with Email/Password or Google Sign-In (Firebase Authentication) to sync habits, goals, goal groups, tasks, task groups, and logs to your private Cloud Firestore path (`users/{uid}`). Pull down on any screen to sync.
+- **Analytics & notifications:** Uses Firebase Analytics for basic app diagnostics and Firebase Cloud Messaging for optional announcements, plus local scheduled notifications (`POST_NOTIFICATIONS`, `SCHEDULE_EXACT_ALARM`, `USE_EXACT_ALARM`, `RECEIVE_BOOT_COMPLETED`).
+- **Microphone permission:** `RECORD_AUDIO` is used only when you actively tap the microphone button for voice task typing.
+- **Account deletion:** Users can permanently delete their Donee account and associated data directly inside Profile settings.
+- **Appearance:** Full Light, Dark, and System theme support using the Outfit font family and Pacifico wordmark.
+
+## Frequently Asked Questions
+**Q: Is Donee free and ad-free?**
+A: Yes. Donee is free to download on Google Play with no ads and no in-app purchases.
+
+**Q: How are Tasks, Habits, and Goals different in Donee?**
+A: Tasks are one-off items you finish once (like "Send invoice"). Habits are recurring routines you repeat daily, weekly, or monthly to build streaks (like "Read 20 min"). Goals are numeric targets you reach step by step by logging progress over time (like "Save ₹50,000" or "Run 100 km").
+
+**Q: Does Donee work offline?**
+A: Yes. Donee uses an offline-first architecture with local on-device storage, so creating and checking off items works immediately without internet. Changes sync to your private Firebase Firestore account when connected.
+
+**Q: Does Donee have an Android home screen widget?**
+A: Yes. Donee includes the Donee Overview home screen widget showing Habits, Tasks, and Goals progress rings at a glance, with automatic light and dark theme support.
+
+**Q: Can I track savings and fitness goals in different units?**
+A: Yes. Donee supports currencies (`₹`, `$`, `€`, `£`, `¥`), counts (`#`), and custom units like `km`, `hours`, `pages`, `steps`, `cal`, `liters`, or `kg`. Goals in the same group with matching units automatically show combined totals.
+
+**Q: How do streaks and milestones work?**
+A: Streak counts track consecutive scheduled completions (daily, weekly, or monthly) and display ⚡ for 1–5 days, 🔥 for 6–10 days, and ⭐ for 11+ days. Detail views track milestones at 7, 14, 21, 30, 60, 90, 180, and 365 days alongside a calendar and contribution heatmap.
+
+**Q: How do I delete my Donee account and data?**
+A: Open Profile inside the Donee app and select the account deletion option to permanently delete your account and data. You can also contact ramascript.main@gmail.com for privacy or deletion questions.
+
+**Q: Why does Donee request microphone permission?**
+A: Microphone access (`RECORD_AUDIO`) is only used when you tap the mic icon inside New Task to dictate tasks with continuous voice typing.
