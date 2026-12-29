@@ -70,4 +70,43 @@
       });
     });
   }
+
+  // Blog category filter + instant search
+  var blogCards = document.querySelectorAll('.blog-card');
+  var blogSearch = document.getElementById('blog-search');
+  var filterPills = document.querySelectorAll('.filter-pill[data-blog-cat]');
+  var blogCount = document.getElementById('blog-count');
+  if (blogCards.length && (blogSearch || filterPills.length)) {
+    var activeCat = 'all';
+    var applyFilter = function () {
+      var q = blogSearch ? blogSearch.value.trim().toLowerCase() : '';
+      var shown = 0;
+      blogCards.forEach(function (card) {
+        var cat = card.getAttribute('data-cat') || '';
+        var hay = card.getAttribute('data-search') || '';
+        var okCat = activeCat === 'all' || cat === activeCat;
+        var okQuery = !q || hay.indexOf(q) !== -1;
+        var show = okCat && okQuery;
+        card.hidden = !show;
+        if (show) shown++;
+      });
+      if (blogCount) {
+        blogCount.textContent = 'Showing ' + shown + ' of ' + blogCards.length + ' articles';
+      }
+    };
+    filterPills.forEach(function (pill) {
+      pill.addEventListener('click', function () {
+        activeCat = pill.getAttribute('data-blog-cat') || 'all';
+        filterPills.forEach(function (b) {
+          var on = b === pill;
+          b.classList.toggle('active', on);
+          b.setAttribute('aria-pressed', String(on));
+        });
+        applyFilter();
+      });
+    });
+    if (blogSearch) {
+      blogSearch.addEventListener('input', applyFilter);
+    }
+  }
 })();

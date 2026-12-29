@@ -57,3 +57,4 @@ Sitemap: https://ramascript.com/Donee/sitemap.xml
 # https://ramascript.com/Donee/app-info.json
 # https://ramascript.com/Donee/faq.json
 # https://ramascript.com/Donee/ai.txt
+# https://ramascript.com/Donee/blog/rss.xml
