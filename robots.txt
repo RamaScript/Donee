@@ -1,23 +1,59 @@
 User-agent: *
 Allow: /
 
+User-agent: Googlebot
+Allow: /
+
+User-agent: Bingbot
+Allow: /
+
 User-agent: GPTBot
 Allow: /
 
 User-agent: OAI-SearchBot
 Allow: /
 
+User-agent: ChatGPT-User
+Allow: /
+
 User-agent: ClaudeBot
+Allow: /
+
+User-agent: Claude-Web
+Allow: /
+
+User-agent: anthropic-ai
 Allow: /
 
 User-agent: PerplexityBot
 Allow: /
 
+User-agent: Perplexity-User
+Allow: /
+
 User-agent: Google-Extended
+Allow: /
+
+User-agent: Applebot
+Allow: /
+
+User-agent: Applebot-Extended
+Allow: /
+
+User-agent: DuckAssistBot
+Allow: /
+
+User-agent: Meta-ExternalAgent
+Allow: /
+
+User-agent: Meta-ExternalFetcher
 Allow: /
 
 Sitemap: https://ramascript.com/Donee/sitemap.xml
 
-# AI Crawler Guides
+# AI / LLM Discovery & Structured Knowledge Feeds
 # https://ramascript.com/Donee/llms.txt
 # https://ramascript.com/Donee/llms-full.txt
+# https://ramascript.com/Donee/app-info.json
+# https://ramascript.com/Donee/faq.json
+# https://ramascript.com/Donee/ai.txt

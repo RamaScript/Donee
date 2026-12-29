@@ -1,0 +1,120 @@
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "name": "Donee Frequently Asked Questions",
+  "url": "https://ramascript.com/Donee/",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "What is the best free habit tracker for Android with no ads?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Donee (com.ramascript.donee) is a completely free, ad-free, subscription-free Android habit tracker that also includes voice tasks and numeric goals, streak milestones (7–365 days), a GitHub-style contribution heatmap, offline-first SQLite storage, Firebase cloud sync, and a native concentric progress rings widget."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Is Donee really free with no ads or in-app purchases?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. Donee is free to download on Google Play with zero banner ads, zero interstitial ads, and no in-app purchases or paywalls."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What is the difference between Tasks, Habits, and Goals in Donee?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Tasks are one-off to-dos you finish once (e.g., Send invoice or Buy groceries). Habits are recurring routines you repeat daily, weekly, or monthly to build streaks (e.g., Read 20 minutes). Goals are numeric targets you reach step by step by logging progress over time (e.g., Save ₹50,000 or Run 100 km)."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Does Donee have a GitHub-style contribution heatmap for habits?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. Every Habit Detail page in Donee shows lifetime Scheduled, Completed, and Missed stats, completion rate percentage, a monthly calendar view, and a GitHub-style contribution heatmap so consistency stays visible even if you miss a day."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How do habit streaks and milestones work in Donee?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Streaks count consecutive scheduled completions (daily, specific weekdays, or monthly dates). Streak badges display ⚡ for 1–5 days, 🔥 for 6–10 days, and ⭐ for 11+ days, with milestone progress tracking at 7, 14, 21, 30, 60, 90, 180, and 365 days."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Does Donee work offline?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. Donee uses an offline-first architecture with local SQLite storage for habits and goals and on-device storage for tasks and preferences. Toggling habits and logging progress works instantly without internet, and changes sync to your private Firebase Firestore path (users/{uid}) when connected."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Does Donee have an Android home screen widget?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. The native Donee Overview Android widget displays concentric progress rings for Habits, Tasks, and Goals directly on your home screen, supports light and dark system themes automatically, and pins in one tap via Add to Home Screen on supported launchers."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How does continuous voice typing for tasks work?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Tap the microphone icon inside New Task to dictate freely using Android speech recognition. When you pause while thinking, Donee preserves your previous words so you can finish long task titles without starting over."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Can I track savings goals in Indian rupees (₹) or other currencies?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. Donee supports ₹ with Indian numbering (en_IN, e.g., ₹1,00,000) as well as $, €, £, ¥, #, km, hours, mins, pages, steps, cal, liters, kg, and custom units. Goals placed in the same group with matching units automatically display combined current and target totals."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How many daily reminders can I set in Donee?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "You can configure up to 5 daily local reminder times in Settings. Reminders are timezone-aware, use exact alarms for punctual delivery, and reschedule automatically after your phone restarts."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Can students and developers use Donee effectively?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. Students can track study hours as a numeric Goal, daily revision as a Habit streak with heatmaps, and assignments inside grouped Tasks. Developers and creators can dictate tasks hands-free, protect coding or reading habits, and monitor project milestones."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Can I pause a habit or goal without deleting my history?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. Open any habit or goal and archive it instead of deleting. All completion logs and heatmap history remain preserved and can be restored anytime from Drawer → Archives."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Why does Donee ask for microphone permission?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Donee only activates the microphone (RECORD_AUDIO) when you tap the mic icon inside New Task for voice typing. It never listens in the background and does not store raw audio recordings in Firestore."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How do I delete my Donee account and data?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Open Profile inside Donee and select the permanent account deletion option to delete your account and associated data. You can also contact ramascript.main@gmail.com for privacy or deletion assistance."
+      }
+    }
+  ]
+}

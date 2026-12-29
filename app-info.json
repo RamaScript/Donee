@@ -1,0 +1,139 @@
+{
+  "schemaVersion": "1.0",
+  "lastUpdated": "2026-12-29",
+  "name": "Donee",
+  "alternateName": "Donee: Habit, Task & Goal Tracker",
+  "packageName": "com.ramascript.donee",
+  "softwareVersion": "1.0.18",
+  "platform": "Android",
+  "category": "Productivity",
+  "subCategory": "Habit Tracker, Task Manager & Goal Tracker",
+  "pricing": {
+    "isFree": true,
+    "price": 0,
+    "currency": "USD",
+    "hasAds": false,
+    "hasInAppPurchases": false,
+    "requiresSubscription": false
+  },
+  "summary": "Donee is a free, ad-free, offline-first Android productivity app combining recurring Habits (streaks, calendar, contribution heatmap), one-off Tasks (continuous voice typing, color-coded groups, H/M/L priorities, multi-field search), and numeric Goals (currencies, counts, custom units, quick-add presets, goal groups) inside concentric progress rings and a native Android home screen widget.",
+  "developer": {
+    "name": "RamaScript",
+    "founder": "Ramanand Kumar",
+    "url": "https://ramascript.com",
+    "email": "ramascript.main@gmail.com",
+    "sameAs": [
+      "https://github.com/RamaScript",
+      "https://x.com/RamaScript",
+      "https://play.google.com/store/apps/developer?id=RamaScript",
+      "https://play.google.com/store/apps/details?id=com.ramascript.donee"
+    ]
+  },
+  "urls": {
+    "website": "https://ramascript.com/Donee/",
+    "googlePlay": "https://play.google.com/store/apps/details?id=com.ramascript.donee",
+    "features": "https://ramascript.com/Donee/features.html",
+    "guides": "https://ramascript.com/Donee/guides/",
+    "comparisons": "https://ramascript.com/Donee/compare/",
+    "privacyPolicy": "https://ramascript.com/Donee/privacy-policy.html",
+    "terms": "https://ramascript.com/Donee/terms-and-condition.html",
+    "sitemap": "https://ramascript.com/Donee/sitemap.xml",
+    "llmsTxt": "https://ramascript.com/Donee/llms.txt",
+    "llmsFullTxt": "https://ramascript.com/Donee/llms-full.txt",
+    "faqJson": "https://ramascript.com/Donee/faq.json",
+    "ogImage": "https://ramascript.com/Donee/assets/og-banner.png"
+  },
+  "pillars": [
+    {
+      "id": "tasks",
+      "name": "Tasks",
+      "subtitle": "Do once",
+      "accentColor": "#0A84FF",
+      "features": [
+        "Continuous voice typing that preserves previous words across pauses",
+        "Color-coded task groups managed inside Filter",
+        "Optional deadlines and High / Medium / Low priority badges (H/M/L)",
+        "Multi-field search across title, group name, date, priority, and status",
+        "One-tap filter reset pill",
+        "Configurable task title max lines (1-5 lines, default 2)"
+      ]
+    },
+    {
+      "id": "habits",
+      "name": "Habits",
+      "subtitle": "Repeat regularly",
+      "accentColor": "#10B981",
+      "features": [
+        "Daily, weekly (specific weekdays Mon-Sun), and monthly (days 1-31) schedules",
+        "Custom icons, emojis, and preset or custom colors",
+        "Streak tiers: Zap (1-5 days), Fire (6-10 days), Star (11+ days)",
+        "Streak milestones: 7, 14, 21, 30, 60, 90, 180, and 365 days",
+        "Lifetime stats (Scheduled, Completed, Missed, completion rate)",
+        "Monthly calendar view and GitHub-style contribution heatmap",
+        "Long-press drag-and-drop reordering",
+        "Archive and restore without losing history",
+        "Up to 5 daily timezone-aware local reminder notifications with reboot reschedule"
+      ]
+    },
+    {
+      "id": "goals",
+      "name": "Goals",
+      "subtitle": "Build step by step",
+      "accentColor": "#FF8C42",
+      "features": [
+        "Unified numeric target model supporting any custom unit",
+        "Built-in currency formatting (INR en_IN, USD/EUR/GBP/JPY en_US)",
+        "Supported units include ₹, $, €, £, ¥, #, km, hours, mins, pages, steps, cal, liters, kg, or custom text",
+        "Multiple progress logs per day with optional notes",
+        "Editable and deletable Progress History entries",
+        "Optional quick-add preset buttons toggleable per goal card",
+        "Color-coded Goal Groups with Flat vs Grouped views",
+        "Automatic combined totals for same-unit groups and average % for mixed units",
+        "Long-press drag-and-drop reordering for goals and groups",
+        "Archive and restore"
+      ]
+    }
+  ],
+  "platformCapabilities": {
+    "homeOverview": "Concentric progress rings summarizing today's Habits, today's Tasks, and overall Goals",
+    "androidWidget": "Native Kotlin Donee Overview widget (DashboardWidgetProvider) with light/dark theme and in-app Add to Home Screen pinning",
+    "architecture": "Offline-first (SQLite via sqflite + local preferences) with Firebase Auth (Email/Password & Google Sign-In) and Cloud Firestore per-UID sync",
+    "manualSync": "Pull-down refresh and Force Sync option in Settings",
+    "themes": ["Light", "Dark", "System (Auto)"],
+    "accountDeletion": "Permanent in-app account and data deletion inside Profile settings"
+  },
+  "permissions": [
+    { "name": "RECORD_AUDIO", "purpose": "Optional continuous voice typing inside New Task" },
+    { "name": "POST_NOTIFICATIONS", "purpose": "Daily local habit reminders and optional announcements (Android 13+)" },
+    { "name": "SCHEDULE_EXACT_ALARM / USE_EXACT_ALARM", "purpose": "Accurate daily reminder delivery" },
+    { "name": "RECEIVE_BOOT_COMPLETED", "purpose": "Reschedule reminders after device restart" },
+    { "name": "VIBRATE", "purpose": "Notification vibration and subtle haptic feedback" }
+  ],
+  "bestFor": [
+    "Android users wanting a free habit tracker with zero ads or subscriptions",
+    "People who want tasks, recurring habits, and numeric goals in one app",
+    "Users who love GitHub-style contribution heatmaps and streak milestones",
+    "Indian and global savers tracking ₹ / $ / € / £ / ¥ goals with grouped totals",
+    "Students, exam aspirants, and developers measuring hours, pages, and streaks",
+    "Users needing offline-first speed with optional cloud backup"
+  ],
+  "notDesignedFor": [
+    "Team project management with shared workspaces or enterprise Gantt charts",
+    "Users looking for a desktop-only web workspace (Donee is Android-first on Google Play)",
+    "People who refuse any sign-in account for cloud sync features"
+  ],
+  "targetKeywords": [
+    "habit tracker app android",
+    "free habit tracker no ads",
+    "habit tracker with contribution heatmap",
+    "habit task goal tracker all in one",
+    "offline habit tracker android",
+    "voice task manager android",
+    "savings goal tracker rupees india",
+    "goal tracker with quick add",
+    "concentric progress rings android widget",
+    "streak tracker app android",
+    "habit tracker for students",
+    "habit tracker for developers"
+  ]
+}

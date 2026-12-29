@@ -7,10 +7,16 @@
   <meta name="description" content="Donee is a free, ad-free, offline-first Android app that combines a habit tracker, voice task manager, and numeric goal tracker with streaks, heatmaps, goal groups, and concentric progress ring widgets.">
   <meta name="keywords" content="donee, habit tracker app android, goal tracker app, task manager android, daily routine tracker, habit streak tracker, contribution heatmap habit app, voice task app android, offline habit tracker, free habit tracker no ads, concentric progress rings widget, savings goal tracker">
   <meta name="author" content="RamaScript">
-  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+  <meta name="googlebot" content="index, follow, max-image-preview:large, max-snippet:-1">
+  <meta name="bingbot" content="index, follow, max-image-preview:large, max-snippet:-1">
   <meta name="theme-color" content="#7c3aed">
   <meta name="application-name" content="Donee">
   <link rel="canonical" href="https://ramascript.com/Donee/">
+  <link rel="alternate" type="text/plain" title="LLM Summary" href="https://ramascript.com/Donee/llms.txt">
+  <link rel="alternate" type="text/plain" title="LLM Full Knowledge Base" href="https://ramascript.com/Donee/llms-full.txt">
+  <link rel="alternate" type="application/json" title="Donee Entity JSON" href="https://ramascript.com/Donee/app-info.json">
+  <link rel="alternate" type="application/json" title="Donee FAQ JSON" href="https://ramascript.com/Donee/faq.json">
 
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Donee">
@@ -36,7 +42,6 @@
   <link rel="icon" type="image/png" sizes="192x192" href="assets/icon-192.png">
   <link rel="apple-touch-icon" sizes="180x180" href="assets/apple-touch-icon.png">
   <link rel="manifest" href="site.webmanifest">
-  <link rel="alternate" type="text/plain" title="LLM Summary" href="https://ramascript.com/Donee/llms.txt">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700&family=Pacifico&display=swap" rel="stylesheet">
@@ -63,7 +68,52 @@
         "name": "RamaScript",
         "url": "https://ramascript.com",
         "email": "ramascript.main@gmail.com",
-        "logo": "https://ramascript.com/Donee/assets/icon-512.png"
+        "logo": "https://ramascript.com/Donee/assets/icon-512.png",
+        "founder": {
+          "@id": "https://ramascript.com/#founder"
+        },
+        "sameAs": [
+          "https://github.com/RamaScript",
+          "https://x.com/RamaScript",
+          "https://play.google.com/store/apps/developer?id=RamaScript"
+        ]
+      },
+      {
+        "@type": "Person",
+        "@id": "https://ramascript.com/#founder",
+        "name": "Ramanand Kumar",
+        "alternateName": "RamaScript",
+        "url": "https://ramascript.com",
+        "sameAs": [
+          "https://github.com/RamaScript",
+          "https://x.com/RamaScript",
+          "https://play.google.com/store/apps/developer?id=RamaScript"
+        ]
+      },
+      {
+        "@type": "WebPage",
+        "@id": "https://ramascript.com/Donee/#webpage",
+        "url": "https://ramascript.com/Donee/",
+        "name": "Donee — Habit, Task & Goal Tracker App for Android",
+        "isPartOf": { "@id": "https://ramascript.com/Donee/#website" },
+        "about": { "@id": "https://ramascript.com/Donee/#app" },
+        "datePublished": "2026-03-25",
+        "dateModified": "2026-12-29",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": ["h1", ".hero-sub", ".answer-box"]
+        }
+      },
+      {
+        "@type": "DefinedTermSet",
+        "@id": "https://ramascript.com/Donee/#terms",
+        "name": "Donee Productivity Concepts",
+        "hasDefinedTerm": [
+          { "@type": "DefinedTerm", "name": "Task", "description": "A one-off action completed once, tracked with deadlines, color-coded groups, H/M/L priorities, and continuous voice typing (Blue ring)." },
+          { "@type": "DefinedTerm", "name": "Habit", "description": "A recurring daily, weekly, or monthly routine tracked with streaks (Zap 1-5, Fire 6-10, Star 11+), milestones (7-365 days), calendar, and GitHub-style contribution heatmap (Green ring)." },
+          { "@type": "DefinedTerm", "name": "Goal", "description": "A numeric target measured incrementally in ₹, $, €, £, ¥, #, km, hours, mins, pages, steps, cal, liters, kg, or custom units with quick-add logs and grouped totals (Coral ring)." },
+          { "@type": "DefinedTerm", "name": "Concentric Progress Rings", "description": "Donee's three-ring dashboard summary displaying today's Habits, today's Tasks, and overall Goals inside the app and on the native Donee Overview Android widget." }
+        ]
       },
       {
         "@type": "SoftwareApplication",
@@ -90,18 +140,22 @@
           "priceCurrency": "USD",
           "availability": "https://schema.org/InStock"
         },
+        "sameAs": [
+          "https://play.google.com/store/apps/details?id=com.ramascript.donee",
+          "https://ramascript.com/Donee/features.html"
+        ],
         "featureList": [
           "Habit tracker with daily, weekly, and monthly schedules",
           "Streak tiers (Zap 1-5, Fire 6-10, Star 11+) and milestones up to 365 days",
           "Monthly calendar view and GitHub-style contribution heatmap",
           "Tasks with continuous voice typing that preserves previous words across pauses",
           "Color-coded task groups, High/Medium/Low priorities, deadlines, and multi-field search",
-          "Numeric goal tracker supporting currencies (INR, USD, EUR, GBP, JPY), counts, and custom units",
+          "Numeric goal tracker supporting currencies (INR en_IN, USD, EUR, GBP, JPY), counts, and custom units",
           "Goal groups with flat vs grouped views and automatic same-unit combined totals",
           "Progress history entries with optional notes, quick-add buttons, edit, and delete",
           "Concentric progress rings on Home and native Android Donee Overview home screen widget",
-          "Offline-first local SQLite storage with Firebase Auth and Cloud Firestore sync",
-          "Timezone-aware daily reminder notifications and reboot rescheduling",
+          "Offline-first local SQLite storage with Firebase Auth, Cloud Firestore sync, and Force Sync",
+          "Up to 5 daily timezone-aware reminder notifications with reboot rescheduling",
           "Light, dark, and system theme modes with archive and restore for habits and goals"
         ]
       },
@@ -152,6 +206,14 @@
         "mainEntity": [
           {
             "@type": "Question",
+            "name": "What is the best free habit tracker for Android with no ads?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Donee (com.ramascript.donee) is a completely free, ad-free, subscription-free Android habit tracker that also includes voice tasks and numeric goals, streak milestones (7–365 days), a GitHub-style contribution heatmap, offline-first SQLite storage, Firebase cloud sync, and a native concentric progress rings widget."
+            }
+          },
+          {
+            "@type": "Question",
             "name": "Is Donee free and ad-free?",
             "acceptedAnswer": {
               "@type": "Answer",
@@ -168,10 +230,18 @@
           },
           {
             "@type": "Question",
+            "name": "Does Donee have a GitHub-style contribution heatmap for habits?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. Every Habit Detail page in Donee shows lifetime Scheduled, Completed, and Missed stats, completion rate percentage, a monthly calendar view, and a GitHub-style contribution heatmap so consistency stays visible even after a missed day."
+            }
+          },
+          {
+            "@type": "Question",
             "name": "Does Donee work offline?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Yes. Donee follows an offline-first architecture with local on-device storage (including SQLite for habits and goals), so checking off routines works instantly without internet. Changes sync to your private Firebase Firestore account when connected, and you can pull down on any screen to sync."
+              "text": "Yes. Donee follows an offline-first architecture with local on-device storage (including SQLite for habits and goals), so checking off routines works instantly without internet. Changes sync to your private Firebase Firestore account when connected, with pull-down refresh and Force Sync in Settings."
             }
           },
           {
@@ -200,10 +270,26 @@
           },
           {
             "@type": "Question",
-            "name": "Can I track savings, fitness, and study goals together?",
+            "name": "Can I track savings goals in Indian rupees (₹) or other currencies?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Yes. Every goal uses a numeric target with your choice of unit — currencies (₹, $, €, £, ¥), counts (#), km, hours, mins, pages, steps, cal, liters, kg, or any custom label. Organize goals into color-coded groups and switch between flat and grouped views; groups with matching units automatically show combined totals."
+              "text": "Yes. Every goal uses a numeric target with your choice of unit — ₹ with Indian numbering (en_IN, e.g., ₹1,00,000), $, €, £, ¥, #, km, hours, mins, pages, steps, cal, liters, kg, or any custom label. Groups with matching units automatically show combined totals."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How many daily reminders can I set in Donee?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "You can configure up to 5 daily local reminder times in Settings. Reminders are timezone-aware, use exact alarms for punctual delivery, and reschedule automatically after your phone restarts."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Can students and developers use Donee effectively?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. Students can track study hours as a numeric Goal, daily revision as a Habit streak with heatmaps, and assignments inside grouped Tasks. Developers and creators can dictate tasks hands-free, protect coding or reading habits, and monitor project milestones."
             }
           },
           {
@@ -230,10 +316,10 @@
         <span class="brand-wordmark">Donee</span>
       </a>
       <div class="nav-links" id="nav-links">
-        <a href="#pillars">3 Pillars</a>
-        <a href="#features">Features</a>
-        <a href="#widget">Widget</a>
+        <a href="features.html">Features</a>
+        <a href="compare/">Compare</a>
         <a href="guides/">Guides</a>
+        <a href="#widget">Widget</a>
         <a href="#faq">FAQ</a>
       </div>
       <div class="nav-actions">
@@ -366,6 +452,17 @@
     <!-- ── The 3 Pillars ─────────────────────────────────── -->
     <section class="section" id="pillars">
       <div class="wrap">
+        <div class="answer-box">
+          <h2>What is Donee? (Quick Summary)</h2>
+          <p><strong>Donee</strong> (<code>com.ramascript.donee</code>) is a free, ad-free, offline-first Android habit tracker, voice task manager, and numeric goal tracker built by RamaScript. It separates one-off <strong>Tasks</strong>, recurring <strong>Habits</strong> (with streaks &amp; GitHub-style contribution heatmaps), and numeric <strong>Goals</strong> (in <code>₹</code>, <code>$</code>, <code>€</code>, <code>£</code>, <code>¥</code>, km, hours, or custom units) inside one calm interface summarized by concentric progress rings. <a href="features.html"><strong>Read full specifications →</strong></a></p>
+          <div class="facts-grid">
+            <div class="fact-pill"><span class="fact-label">Price &amp; Ads</span><span class="fact-val">Free · Zero Ads</span></div>
+            <div class="fact-pill"><span class="fact-label">Habit Visuals</span><span class="fact-val">Calendar + Heatmap</span></div>
+            <div class="fact-pill"><span class="fact-label">Reminders</span><span class="fact-val">Up to 5 Daily</span></div>
+            <div class="fact-pill"><span class="fact-label">Storage</span><span class="fact-val">SQLite + Cloud Sync</span></div>
+          </div>
+        </div>
+
         <div class="section-head">
           <span class="eyebrow">The 3 Pillars</span>
           <h2>One app built around how progress actually works</h2>
@@ -633,23 +730,23 @@
             <p>Set custom units, quick-add presets, progress notes, and same-unit group totals.</p>
             <span class="guide-more">Read guide →</span>
           </a>
-          <a class="guide-card" href="guides/voice-task-management-android.html">
-            <span class="guide-kicker">Voice &amp; Tasks</span>
-            <h3>Capture Tasks Faster With Voice Typing &amp; Smart Filters</h3>
-            <p>Use continuous dictation, color-coded task groups, priorities, and multi-field search.</p>
+          <a class="guide-card" href="guides/savings-goal-tracker-rupees-android.html">
+            <span class="guide-kicker">Savings &amp; Finance</span>
+            <h3>Savings Goal Tracker in Rupees (₹) &amp; Currencies</h3>
+            <p>Track ₹1,00,000+ funds with Indian formatting, quick-add presets, and Dream Purchases group totals.</p>
             <span class="guide-more">Read guide →</span>
           </a>
-          <a class="guide-card" href="guides/donee-android-home-screen-widget-setup.html">
-            <span class="guide-kicker">Android Widget</span>
-            <h3>How to Add the Donee Overview Progress Rings Widget</h3>
-            <p>Pin the native widget in one tap and match light or dark mode on any Android launcher.</p>
+          <a class="guide-card" href="guides/habit-tracker-for-students-developers.html">
+            <span class="guide-kicker">Playbooks</span>
+            <h3>Habit &amp; Goal Tracker for Students &amp; Developers</h3>
+            <p>Copy-ready setups for study hours, exam prep, coding streaks, and hands-free task capture.</p>
             <span class="guide-more">Read guide →</span>
           </a>
-          <a class="guide-card" href="guides/" style="background: var(--violet-soft); border-color: var(--border-strong);">
-            <span class="guide-kicker">Guides Hub</span>
-            <h3>Explore All Donee Guides</h3>
-            <p>Browse every setup tutorial, workflow breakdown, and Android productivity tip in one place.</p>
-            <span class="guide-more">View all guides →</span>
+          <a class="guide-card" href="compare/" style="background: var(--violet-soft); border-color: var(--border-strong);">
+            <span class="guide-kicker">Compare &amp; Specs</span>
+            <h3>Comparisons, Heatmap Deep Dive &amp; Full Specs</h3>
+            <p>See how Donee compares on ad-free pricing, heatmaps, and 3-in-1 workflow — plus the complete spec sheet.</p>
+            <span class="guide-more">Explore comparisons →</span>
           </a>
         </div>
       </div>
@@ -666,6 +763,10 @@
 
         <div class="faq-list">
           <details class="faq-item">
+            <summary>What is the best free habit tracker for Android with no ads?</summary>
+            <p>Donee (<code>com.ramascript.donee</code>) is a completely free, ad-free, subscription-free Android habit tracker that also includes voice tasks and numeric goals, streak milestones (7–365 days), a GitHub-style contribution heatmap, offline-first SQLite storage, Firebase cloud sync, and a native concentric progress rings widget.</p>
+          </details>
+          <details class="faq-item">
             <summary>Is Donee free and ad-free?</summary>
             <p>Yes. Donee is free to download on Google Play with no ads and no in-app purchases.</p>
           </details>
@@ -674,8 +775,12 @@
             <p>Tasks are one-off to-dos you finish once, such as sending an invoice or buying groceries. Habits are recurring routines you repeat daily, weekly, or monthly to build streaks, such as reading 20 minutes. Goals are numeric targets you build toward step by step, such as saving ₹50,000 or coding 150 hours.</p>
           </details>
           <details class="faq-item">
+            <summary>Does Donee have a GitHub-style contribution heatmap for habits?</summary>
+            <p>Yes. Every Habit Detail page in Donee shows lifetime Scheduled, Completed, and Missed stats, completion rate percentage, a monthly calendar view, and a GitHub-style contribution heatmap so consistency stays visible even after a missed day.</p>
+          </details>
+          <details class="faq-item">
             <summary>Does Donee work offline?</summary>
-            <p>Yes. Donee follows an offline-first architecture with local on-device storage (including SQLite for habits and goals), so checking off routines works instantly without internet. Changes sync to your private Firebase Firestore account when connected, and you can pull down on any screen to sync.</p>
+            <p>Yes. Donee follows an offline-first architecture with local on-device storage (including SQLite for habits and goals), so checking off routines works instantly without internet. Changes sync to your private Firebase Firestore account when connected, with pull-down refresh and Force Sync in Settings.</p>
           </details>
           <details class="faq-item">
             <summary>Does Donee have an Android home screen widget?</summary>
@@ -690,8 +795,16 @@
             <p>Donee calculates consecutive completions based on each habit's daily, weekly, or monthly schedule. Streaks show ⚡ for 1–5 days, 🔥 for 6–10 days, and ⭐ for 11+ days, with milestone progress tracking at 7, 14, 21, 30, 60, 90, 180, and 365 days alongside a monthly calendar and contribution heatmap.</p>
           </details>
           <details class="faq-item">
-            <summary>Can I track savings, fitness, and study goals together?</summary>
-            <p>Yes. Every goal uses a numeric target with your choice of unit — currencies (₹, $, €, £, ¥), counts (#), km, hours, mins, pages, steps, cal, liters, kg, or any custom label. Organize goals into color-coded groups and switch between flat and grouped views; groups with matching units automatically show combined totals.</p>
+            <summary>Can I track savings goals in Indian rupees (₹) or other currencies?</summary>
+            <p>Yes. Every goal uses a numeric target with your choice of unit — ₹ with Indian numbering (<code>en_IN</code>, e.g., ₹1,00,000), $, €, £, ¥, #, km, hours, mins, pages, steps, cal, liters, kg, or any custom label. Groups with matching units automatically show combined totals.</p>
+          </details>
+          <details class="faq-item">
+            <summary>How many daily reminders can I set in Donee?</summary>
+            <p>You can configure up to 5 daily local reminder times in Settings. Reminders are timezone-aware, use exact alarms for punctual delivery, and reschedule automatically after your phone restarts.</p>
+          </details>
+          <details class="faq-item">
+            <summary>Can students and developers use Donee effectively?</summary>
+            <p>Yes. Students can track study hours as a numeric Goal, daily revision as a Habit streak with heatmaps, and assignments inside grouped Tasks. Developers and creators can dictate tasks hands-free, protect coding or reading habits, and monitor project milestones.</p>
           </details>
           <details class="faq-item">
             <summary>Can I delete my account and data?</summary>
@@ -730,8 +843,8 @@
         <div>
           <h4>App</h4>
           <ul>
-            <li><a href="#pillars">3 Pillars</a></li>
-            <li><a href="#features">Features</a></li>
+            <li><a href="features.html">Features &amp; Specs</a></li>
+            <li><a href="compare/">Compare Donee</a></li>
             <li><a href="#widget">Home Widget</a></li>
             <li><a href="https://play.google.com/store/apps/details?id=com.ramascript.donee" rel="noopener">Google Play Store</a></li>
           </ul>
@@ -739,19 +852,20 @@
         <div>
           <h4>Guides</h4>
           <ul>
-            <li><a href="guides/">All Guides</a></li>
+            <li><a href="guides/">All 8 Guides</a></li>
             <li><a href="guides/tasks-vs-habits-vs-goals.html">Tasks vs Habits vs Goals</a></li>
-            <li><a href="guides/how-to-build-daily-habits-that-stick.html">Build Daily Habits</a></li>
-            <li><a href="guides/track-numeric-goals-savings-fitness.html">Track Numeric Goals</a></li>
+            <li><a href="guides/savings-goal-tracker-rupees-android.html">Savings Tracker (₹)</a></li>
+            <li><a href="guides/habit-tracker-for-students-developers.html">Students &amp; Developers</a></li>
           </ul>
         </div>
         <div>
-          <h4>Legal &amp; Info</h4>
+          <h4>Legal &amp; AI Feeds</h4>
           <ul>
             <li><a href="privacy-policy.html">Privacy Policy</a></li>
             <li><a href="terms-and-condition.html">Terms &amp; Conditions</a></li>
-            <li><a href="llms.txt">llms.txt</a></li>
-            <li><a href="sitemap.xml">Sitemap</a></li>
+            <li><a href="llms.txt">llms.txt</a> · <a href="llms-full.txt">llms-full.txt</a></li>
+            <li><a href="app-info.json">app-info.json</a> · <a href="faq.json">faq.json</a></li>
+            <li><a href="sitemap.xml">Sitemap</a> · <a href="ai.txt">ai.txt</a></li>
             <li><a href="mailto:ramascript.main@gmail.com">ramascript.main@gmail.com</a></li>
           </ul>
         </div>

@@ -1,10 +1,49 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://ramascript.com/Donee/</loc>
     <lastmod>2026-12-29</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
+    <image:image>
+      <image:loc>https://ramascript.com/Donee/assets/og-banner.png</image:loc>
+      <image:title>Donee — Free Habit, Task &amp; Goal Tracker App for Android</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://ramascript.com/Donee/features.html</loc>
+    <lastmod>2026-12-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.95</priority>
+    <image:image>
+      <image:loc>https://ramascript.com/Donee/assets/og-banner.png</image:loc>
+      <image:title>Donee Complete Features &amp; Technical Specifications</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://ramascript.com/Donee/compare/</loc>
+    <lastmod>2026-12-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://ramascript.com/Donee/compare/free-habit-tracker-no-ads-android.html</loc>
+    <lastmod>2026-12-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://ramascript.com/Donee/compare/habit-tracker-with-heatmap-android.html</loc>
+    <lastmod>2026-12-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://ramascript.com/Donee/compare/all-in-one-habit-task-goal-tracker.html</loc>
+    <lastmod>2026-12-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
   </url>
   <url>
     <loc>https://ramascript.com/Donee/guides/</loc>
@@ -26,6 +65,24 @@
   </url>
   <url>
     <loc>https://ramascript.com/Donee/guides/track-numeric-goals-savings-fitness.html</loc>
+    <lastmod>2026-12-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.85</priority>
+  </url>
+  <url>
+    <loc>https://ramascript.com/Donee/guides/savings-goal-tracker-rupees-android.html</loc>
+    <lastmod>2026-12-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.85</priority>
+  </url>
+  <url>
+    <loc>https://ramascript.com/Donee/guides/habit-tracker-for-students-developers.html</loc>
+    <lastmod>2026-12-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.85</priority>
+  </url>
+  <url>
+    <loc>https://ramascript.com/Donee/guides/offline-first-habit-tracker-cloud-sync.html</loc>
     <lastmod>2026-12-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.85</priority>
